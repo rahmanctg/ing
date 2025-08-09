@@ -1,0 +1,48 @@
+body{
+    text-align: center;
+}
+
+image{
+    color: orange;
+}
+input{
+    font-size: 23px;
+}
+p{
+    font-size: 20px;
+}
+p{
+    color: cadetblue;
+}
+#boro{
+    color: brown;
+}
+
+
+#majari{
+color: olive;
+}
+#coto{
+    color:green;
+}
+#beshi{
+    font-size: 10px;
+}
+button{
+    background-color:pink;
+}
+button{
+    font-size: 18px;
+}
+h1{
+    font-size: 40px;
+}
+h1{
+    color: orangered;
+}
+a{
+    background-color: skyblue;
+}
+input{
+    background-color: lightblue; color: olive;
+}
